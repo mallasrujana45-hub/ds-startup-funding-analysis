@@ -1,6 +1,13 @@
 # Startup Funding & Sector Investment Dashboard
 
 An interactive Data Science project to analyze startup funding patterns, explore sector-wise investments, and predict startup industry categories using Machine Learning.
+## Live Dashboard
+
+**Startup Funding & Sector Investment Dashboard**
+
+Explore the live interactive dashboard here:
+
+Click Here to Open My Live Dashboard- https://ds-startup-funding-analysis-vnwudh8bb8cxa3hfe2bwpj.streamlit.app
 
 ## 1. Problem Statement
 
